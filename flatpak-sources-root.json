@@ -771,59 +771,59 @@
     },
     {
         "type": "file",
-        "url": "https://plugins.gradle.org/m2/org/jetbrains/compose/compose-gradle-plugin/1.12.2/compose-gradle-plugin-1.12.2.jar",
-        "sha512": "9fb1f2c84559642443d987b7ecb04006dad74b3ce3ed72703ec2281a91caaeeb7f15d4b97a587e392ac4fc523b2959f06e7f17fb90d611a096367e24abbeacf2",
-        "dest": "./offline-repository/org/jetbrains/compose/compose-gradle-plugin/1.12.2",
-        "dest-filename": "compose-gradle-plugin-1.12.2.jar"
+        "url": "https://plugins.gradle.org/m2/org/jetbrains/compose/compose-gradle-plugin/1.13.0/compose-gradle-plugin-1.13.0.jar",
+        "sha512": "2823458d95bbd8765b8ffdd0e9013ea3f7527a16c642e09d4e28e9c7e3104c600af52589859c8f8d97d6be608b822f363dc4125f303a69e0f26484c2f13ac8fe",
+        "dest": "./offline-repository/org/jetbrains/compose/compose-gradle-plugin/1.13.0",
+        "dest-filename": "compose-gradle-plugin-1.13.0.jar"
     },
     {
         "type": "file",
-        "url": "https://plugins.gradle.org/m2/org/jetbrains/compose/compose-gradle-plugin/1.12.2/compose-gradle-plugin-1.12.2.module",
-        "sha512": "90bca10167e8ad5ee0f0f7dd985aeb2087c5ef50b432f62bac156407e6a9c80a89d4364a7191762912a93b08ade1f5eb50319cc97a20abbb6c15277cc4dc0c05",
-        "dest": "./offline-repository/org/jetbrains/compose/compose-gradle-plugin/1.12.2",
-        "dest-filename": "compose-gradle-plugin-1.12.2.module"
+        "url": "https://plugins.gradle.org/m2/org/jetbrains/compose/compose-gradle-plugin/1.13.0/compose-gradle-plugin-1.13.0.module",
+        "sha512": "0ecb9afc7323ba12c1c150f0026f029d5e61b1d7a0888bb75460eca724e7e78cae1721a6356e40f73d50eb4b1f206ee2967f1f6ba822ed497de4093690da97c6",
+        "dest": "./offline-repository/org/jetbrains/compose/compose-gradle-plugin/1.13.0",
+        "dest-filename": "compose-gradle-plugin-1.13.0.module"
     },
     {
         "type": "file",
-        "url": "https://plugins.gradle.org/m2/org/jetbrains/compose/compose-gradle-plugin/1.12.2/compose-gradle-plugin-1.12.2.pom",
-        "sha512": "f30529f0c40eb75536999aa57495e0866a67d4c90057252b8b41cfd86a7f93f03ada5704ed233b741c1ec3d4458382569065447a1b35a31684d1a89bb1c24d8b",
-        "dest": "./offline-repository/org/jetbrains/compose/compose-gradle-plugin/1.12.2",
-        "dest-filename": "compose-gradle-plugin-1.12.2.pom"
+        "url": "https://plugins.gradle.org/m2/org/jetbrains/compose/compose-gradle-plugin/1.13.0/compose-gradle-plugin-1.13.0.pom",
+        "sha512": "20efea677e627d726bfe9ebb3cfdecf8b956f7ba0d52e68d59e8f8f24e60be8cbbb40ff087c52a0765ce4fb0635bc12af7e433a8f77517f00ffe9c3f077f12af",
+        "dest": "./offline-repository/org/jetbrains/compose/compose-gradle-plugin/1.13.0",
+        "dest-filename": "compose-gradle-plugin-1.13.0.pom"
     },
     {
         "type": "file",
-        "url": "https://plugins.gradle.org/m2/org/jetbrains/compose/hot-reload/hot-reload-gradle-plugin/1.2.0/hot-reload-gradle-plugin-1.2.0.jar",
-        "sha512": "7dc53b4971ee5b2cd080255516f2f966a3776a973aa44c8931cab28fbc3ac317a41c038422f1f2c78a2b710bad7c20aa91c9e7e5d83a5f6801cf6df4c7db0618",
-        "dest": "./offline-repository/org/jetbrains/compose/hot-reload/hot-reload-gradle-plugin/1.2.0",
-        "dest-filename": "hot-reload-gradle-plugin-1.2.0.jar"
+        "url": "https://plugins.gradle.org/m2/org/jetbrains/compose/hot-reload/hot-reload-gradle-plugin/1.3.0/hot-reload-gradle-plugin-1.3.0.jar",
+        "sha512": "f07bcec5d4e92536bc19920073228a10592cd4f68a13dbcac4486ad559017d76214ad0789c3335470e6b7654e96fdc6f844f4edaa202b867cbba01dfa7155ae4",
+        "dest": "./offline-repository/org/jetbrains/compose/hot-reload/hot-reload-gradle-plugin/1.3.0",
+        "dest-filename": "hot-reload-gradle-plugin-1.3.0.jar"
     },
     {
         "type": "file",
-        "url": "https://plugins.gradle.org/m2/org/jetbrains/compose/hot-reload/hot-reload-gradle-plugin/1.2.0/hot-reload-gradle-plugin-1.2.0.module",
-        "sha512": "a150678f7012d86a9782321bb7abd5b92dee411eb3e74b81b92e9e13824640537f436fa4cc4da0e6d13349a39bf78345da6050767927dcc792523202861536da",
-        "dest": "./offline-repository/org/jetbrains/compose/hot-reload/hot-reload-gradle-plugin/1.2.0",
-        "dest-filename": "hot-reload-gradle-plugin-1.2.0.module"
+        "url": "https://plugins.gradle.org/m2/org/jetbrains/compose/hot-reload/hot-reload-gradle-plugin/1.3.0/hot-reload-gradle-plugin-1.3.0.module",
+        "sha512": "1aaf9f56a6e724ce9107fcb48bb22a06799211ee4f08c5e011fd138c23f0248035bcb15fc2d59c9562b48998ec28c6770505ad9e2fdc709cdd74becb7a4c1f9c",
+        "dest": "./offline-repository/org/jetbrains/compose/hot-reload/hot-reload-gradle-plugin/1.3.0",
+        "dest-filename": "hot-reload-gradle-plugin-1.3.0.module"
     },
     {
         "type": "file",
-        "url": "https://plugins.gradle.org/m2/org/jetbrains/compose/hot-reload/hot-reload-gradle-plugin/1.2.0/hot-reload-gradle-plugin-1.2.0.pom",
-        "sha512": "af3b21d309c53f31d10b9ee8254ed51e1d0636667544366fabc5fd90128b8d10c3c8fc5516169ff99e6e6b1bb07b0d64bdc97de4bad00d48b68bbf03dcbcb5ed",
-        "dest": "./offline-repository/org/jetbrains/compose/hot-reload/hot-reload-gradle-plugin/1.2.0",
-        "dest-filename": "hot-reload-gradle-plugin-1.2.0.pom"
+        "url": "https://plugins.gradle.org/m2/org/jetbrains/compose/hot-reload/hot-reload-gradle-plugin/1.3.0/hot-reload-gradle-plugin-1.3.0.pom",
+        "sha512": "22c8a78340b795aa89fc1b650fea1dc4955c3390d1e664709207790cde58a564e57cd1e91e0e829ad02efdd45e46c11ee5bcf7725669a3e85c31ff92beead92a",
+        "dest": "./offline-repository/org/jetbrains/compose/hot-reload/hot-reload-gradle-plugin/1.3.0",
+        "dest-filename": "hot-reload-gradle-plugin-1.3.0.pom"
     },
     {
         "type": "file",
-        "url": "https://plugins.gradle.org/m2/org/jetbrains/compose/hot-reload/org.jetbrains.compose.hot-reload.gradle.plugin/1.2.0/org.jetbrains.compose.hot-reload.gradle.plugin-1.2.0.pom",
-        "sha512": "f522fdb330915514801818f61542619fac5018aba63b8d064304af4f6c48f6027c8ef8448c58cc6ce1540fd3f0b9c5bed18e2887c34ec858a6292002f8bce29d",
-        "dest": "./offline-repository/org/jetbrains/compose/hot-reload/org.jetbrains.compose.hot-reload.gradle.plugin/1.2.0",
-        "dest-filename": "org.jetbrains.compose.hot-reload.gradle.plugin-1.2.0.pom"
+        "url": "https://plugins.gradle.org/m2/org/jetbrains/compose/hot-reload/org.jetbrains.compose.hot-reload.gradle.plugin/1.3.0/org.jetbrains.compose.hot-reload.gradle.plugin-1.3.0.pom",
+        "sha512": "a889173a72f95f96c0627941c6445d4f2a5bc8e31c21f450dfdede50339f11e648e934625e8e0bddde18dbb0331273ae6994a30e718460eb88c29b135d82628b",
+        "dest": "./offline-repository/org/jetbrains/compose/hot-reload/org.jetbrains.compose.hot-reload.gradle.plugin/1.3.0",
+        "dest-filename": "org.jetbrains.compose.hot-reload.gradle.plugin-1.3.0.pom"
     },
     {
         "type": "file",
-        "url": "https://plugins.gradle.org/m2/org/jetbrains/compose/org.jetbrains.compose.gradle.plugin/1.12.2/org.jetbrains.compose.gradle.plugin-1.12.2.pom",
-        "sha512": "3b75adbd8c8061af3725f52be34efe84ffac318a644221e8c70eedfb478134d0c985a1080f9c6b01b2c8b6281f7cbbc1d9e718dbda75f5555e7d85199b21b9fd",
-        "dest": "./offline-repository/org/jetbrains/compose/org.jetbrains.compose.gradle.plugin/1.12.2",
-        "dest-filename": "org.jetbrains.compose.gradle.plugin-1.12.2.pom"
+        "url": "https://plugins.gradle.org/m2/org/jetbrains/compose/org.jetbrains.compose.gradle.plugin/1.13.0/org.jetbrains.compose.gradle.plugin-1.13.0.pom",
+        "sha512": "982bf05b988aa849ee9ee8d71b6bb8c90ae5a63444a72c21b744e4838b040dd80f551c81500ae5570336b9564cbeeddd1e16e2da2ff62bf34de4614450ca73bc",
+        "dest": "./offline-repository/org/jetbrains/compose/org.jetbrains.compose.gradle.plugin/1.13.0",
+        "dest-filename": "org.jetbrains.compose.gradle.plugin-1.13.0.pom"
     },
     {
         "type": "file",
