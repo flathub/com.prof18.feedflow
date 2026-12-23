@@ -2164,20 +2164,6 @@
   },
   {
     "type": "file",
-    "url": "https://repo.maven.apache.org/maven2/org/jetbrains/compose/desktop/desktop-jvm-linux-arm64/1.12.2/desktop-jvm-linux-arm64-1.12.2.pom",
-    "sha512": "b1d182aeb1f0d347e933c75e1190086058da049b1b5ef9189a0ada026e755dd48b3ebd4ab3e19b4d54f47ab8811773b1e5b0819aee663b9e1e5cf31c7afaacc3",
-    "dest": "./offline-repository/org/jetbrains/compose/desktop/desktop-jvm-linux-arm64/1.12.2",
-    "dest-filename": "desktop-jvm-linux-arm64-1.12.2.pom"
-  },
-  {
-    "type": "file",
-    "url": "https://repo.maven.apache.org/maven2/org/jetbrains/skiko/skiko-awt-runtime-linux-arm64/0.150.2/skiko-awt-runtime-linux-arm64-0.150.2.jar",
-    "sha512": "596e477c14cf2c32ccc052dbab4ec92565960e3d1fd2a874d7296825d43be1e4ab38644a636256768e39d6304bffa7e4ddf483b5acb2afab090ca39309904c13",
-    "dest": "./offline-repository/org/jetbrains/skiko/skiko-awt-runtime-linux-arm64/0.150.2",
-    "dest-filename": "skiko-awt-runtime-linux-arm64-0.150.2.jar"
-  },
-  {
-    "type": "file",
     "url": "https://www.jetbrains.com/intellij-repository/releases/com/jetbrains/intellij/platform/icons/263.7307.356/icons-263.7307.356.jar",
     "sha512": "7fb919ddcc120e8d74dcbb3f7e71d51d38663279c1568e05d7fd6ede3f9932f8b1b250eaf222433020cc519f62a857e8d679a5f1b9d1a09a9f59066d68956b7d",
     "dest": "./offline-repository/com/jetbrains/intellij/platform/icons/263.7307.356",
